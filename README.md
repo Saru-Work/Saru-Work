@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312E81,100:0891B2&height=220&section=header&text=Saruhasan%20Thavachelvan&fontSize=42&fontColor=E0F2FE&animation=fadeIn&fontAlignY=38&desc=Freelance%20Software%20Engineer&descSize=17&descColor=C4B5FD&descAlignY=58" width="100%" alt="Saruhasan Thavachelvan - Freelance Software Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:065F46,100:0D9488&height=220&section=header&text=Saruhasan%20Thavachelvan&fontSize=42&fontColor=ECFDF5&animation=fadeIn&fontAlignY=38&desc=Freelance%20Software%20Engineer&descSize=17&descColor=A7F3D0&descAlignY=58" width="100%" alt="Saruhasan Thavachelvan - Freelance Software Engineer" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/saruhasan-thavachelvan)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Saru-Work)

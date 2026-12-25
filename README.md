@@ -22,23 +22,24 @@ Freelance Software Engineer and Computing & Information Systems undergraduate at
 - **Cloud & DevOps:** Containerization, CI/CD, deployment, and infrastructure.
 - **AI Engineering:** LLM applications, embeddings, RAG, and AI integrations.
 
+
 ## Tech Stack
 
 **Languages & Frameworks**
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,nextjs,tailwind,nodejs,express,fastapi,spring" />
 </p>
 
 **Databases & Cloud**
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma,firebase,aws,docker,githubactions,nginx,linux" />
 </p>
 
 **AI & LLM Engineering**
 
-<p align="left">
+<p align="center">
   <a href="https://openai.com">
     <img src="https://img.shields.io/badge/OpenAI-FFFFFF?style=for-the-badge&logo=openai&logoColor=412991" height="40" alt="OpenAI" />
   </a>
@@ -55,9 +56,10 @@ Freelance Software Engineer and Computing & Information Systems undergraduate at
 
 **Development Tools**
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode" />
 </p>
+
 
 ## Selected Projects
 

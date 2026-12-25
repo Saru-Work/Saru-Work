@@ -11,61 +11,57 @@
 
 ---
 
-## About
+I build backend systems, APIs, and web and mobile applications, focusing on clean architecture, maintainability, and practical engineering solutions. I am an undergraduate at **Sabaragamuwa University of Sri Lanka**, interested in backend engineering, system design, distributed systems, cloud infrastructure, and AI engineering.
 
-Freelance Software Engineer and Computing & Information Systems undergraduate at **Sabaragamuwa University of Sri Lanka**. I build backend systems, APIs, and web and mobile applications, with an interest in system design, distributed systems, cloud infrastructure, and AI engineering.
+## What I Build
+
+- **Backend Systems:** REST APIs, authentication, database design, and scalable backend architectures.
+- **Full-Stack Applications:** Web and mobile applications with modern frontend and backend technologies.
+- **Cloud & Infrastructure:** Containerization, CI/CD pipelines, deployment, and infrastructure management.
+- **AI Engineering:** LLM applications, embeddings, retrieval-augmented generation (RAG), and AI integrations.
 
 ## Tech Stack
 
-**Languages**
+**Languages, Frameworks & Data**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,java" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,nextjs,tailwind,nodejs,express,fastapi,spring,postgres,mysql,mongodb,redis,prisma,firebase" />
 </p>
 
-**Frontend & Backend**
+**AI & LLM Engineering**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,fastapi,spring" />
+<p align="left">
+  <img src="https://cdn.simpleicons.org/openai/412991" width="40" height="40" alt="OpenAI" />
+  <img src="https://cdn.simpleicons.org/langchain/1C3C3C" width="40" height="40" alt="LangChain" />
+  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="40" height="40" alt="Hugging Face" />
+  <img src="https://cdn.simpleicons.org/ollama/000000" width="40" height="40" alt="Ollama" />
 </p>
 
-**Databases & Cloud**
+**Cloud, Infrastructure & Tools**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma,firebase,aws,docker,githubactions,nginx,linux" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,nginx,linux,git,github,postman,figma,vscode" />
 </p>
 
-**AI & Tools**
+## Selected Projects
 
-<p>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-  <img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode" />
-</p>
+**HallSync** — Faculty Lecture Hall Management & Smart Scheduling System
 
-## Projects
-
-### HallSync
-**Lecture Hall Management & Smart Scheduling System**
-
-Mobile application for university lecture scheduling, hall allocation, and department communication.
+Mobile application for lecture scheduling, hall allocation, role-based access, and department notifications.
 
 `React Native` `FastAPI` `MongoDB` `JWT`
 
-### Viwahaa
-**Full-Stack Matrimony Platform**
+**Viwahaa** — Full-Stack Matrimony Platform
 
-Platform for user profiles, memberships, subscriptions, payments, and administrative workflows.
+Platform for user profiles, memberships, subscriptions, payment tracking, and administrative workflows.
 
 `React` `Node.js` `Express.js` `Prisma` `MySQL`
 
-## Current Interests
+## My Approach
 
-- **Backend:** API architecture, caching, database optimization
-- **System Design:** Scalability, distributed systems, fault tolerance
-- **AI Engineering:** LLMs, RAG, embeddings, vector search
-- **Cloud & DevOps:** AWS, Docker, CI/CD
+I believe good software engineering starts with understanding the problem, making thoughtful architectural decisions, and building solutions that remain maintainable as they grow.
+
+I focus on writing clean code, understanding the systems I build, and continuously improving my engineering skills.
 
 ---
 

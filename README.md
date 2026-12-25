@@ -1,63 +1,74 @@
 
-# Saruhasan Thavachelvan
+<div align="center">
 
-### Software Engineer | Backend & Systems Engineering
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=60&lines=Saruhasan+Thavachelvan" alt="Saruhasan Thavachelvan" />
 
-Backend Engineering · System Design · Distributed Systems · AI Engineering
+### Freelance Software Engineer
 
-[LinkedIn](https://linkedin.com/in/saruhasan-thavachelvan) · [GitHub](https://github.com/Saru-Work) · [Email](mailto:saruatwork@email.com) · Sri Lanka
+Building reliable software through thoughtful engineering and clean architecture.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/saruhasan-thavachelvan)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Saru-Work)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:saruatwork@email.com)
+
+</div>
 
 ---
 
-## Profile
+## About Me
 
-Software Engineer and Computing & Information Systems undergraduate at **Sabaragamuwa University of Sri Lanka**, focused on building reliable backend systems, well-designed APIs, and scalable software applications.
+I am a Freelance Software Engineer and Computing & Information Systems undergraduate at **Sabaragamuwa University of Sri Lanka**.
 
-Interested in backend architecture, distributed systems, cloud infrastructure, and applied AI. Currently exploring LLM-powered applications, retrieval-augmented generation (RAG), and modern system design approaches.
+I build backend systems, REST APIs, and web and mobile applications, focusing on clean architecture, maintainability, reliability, and practical problem-solving.
 
-I value clean architecture, maintainable code, practical problem-solving, and continuous learning.
+My primary interests include backend engineering, system design, distributed systems, cloud infrastructure, and applied AI, particularly LLM-powered applications and retrieval-augmented generation (RAG).
+
+I enjoy understanding complex problems, designing practical solutions, and continuously improving the way software is engineered.
 
 ---
 
 ## Technical Skills
 
-**Languages**
+### Programming Languages
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=ts,js,python,java" alt="TypeScript, JavaScript, Python, Java" />
 </p>
 
-**Frontend Development**
+### Frontend Development
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" alt="React, Next.js, Tailwind CSS" />
 </p>
 
-**Backend Development**
+### Backend Development
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,spring" alt="Node.js, Express.js, FastAPI, Spring Boot" />
 </p>
 
-**Databases & Data Management**
+### Databases & ORM
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma,firebase" alt="PostgreSQL, MySQL, MongoDB, Redis, Prisma, Firebase" />
 </p>
 
-**Cloud & DevOps**
+### Cloud & DevOps
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,nginx,linux" alt="AWS, Docker, GitHub Actions, Nginx, Linux" />
 </p>
 
-**AI & Machine Learning**
+### AI & LLM Engineering
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=openai,huggingface,ollama" alt="OpenAI, Hugging Face, Ollama" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
 </p>
 
-**Development Tools**
+### Development Tools
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode" alt="Git, GitHub, Postman, Figma, VS Code" />
@@ -65,7 +76,7 @@ I value clean architecture, maintainable code, practical problem-solving, and co
 
 ---
 
-## Selected Projects
+## Featured Projects
 
 ### HallSync
 **Faculty Lecture Hall Management & Smart Scheduling System**
@@ -96,42 +107,25 @@ A full-stack platform supporting user profiles, membership management, subscript
 
 ---
 
-## Areas of Interest
+## Current Focus
 
-| Domain | Focus Areas |
+| Area | Focus |
 |:---|:---|
-| Backend Engineering | API architecture, database optimization, caching, message queues |
-| System Design | Scalability, reliability, fault tolerance, distributed systems |
-| Cloud & DevOps | AWS, containerization, CI/CD, infrastructure automation |
-| AI Engineering | LLM applications, embeddings, RAG, vector search, re-ranking |
+| Backend Engineering | API architecture, caching, message queues, database optimization |
+| System Design | Scalable architectures, distributed systems, fault tolerance |
+| AI Engineering | LLM applications, embeddings, RAG pipelines, vector search |
+| Cloud & DevOps | AWS, Docker, CI/CD, infrastructure automation |
 
 ---
 
-## GitHub Activity
+## Let's Connect
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Saru-Work&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saru-Work&layout=compact&hide_border=true&theme=transparent" height="165" alt="Most used programming languages" />
-</p>
+I am open to freelance opportunities, software engineering collaborations, and conversations about backend development, system architecture, and building meaningful software.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Saru-Work&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-</p>
+<div align="left">
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/saruhasan-thavachelvan)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Saru-Work)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:saruatwork@email.com)
 
-## Connect
-
-Open to connecting with engineers, developers, and people working on interesting software engineering problems.
-
-<p align="left">
-  <a href="https://linkedin.com/in/saruhasan-thavachelvan">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Saru-Work">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:saruatwork@email.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+</div>

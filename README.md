@@ -86,7 +86,4 @@ I believe good software engineering starts with understanding the problem, makin
 Open to freelance opportunities and software engineering collaborations.
 
 [LinkedIn](https://linkedin.com/in/saruhasan-thavachelvan) · [GitHub](https://github.com/Saru-Work) · [Email](mailto:saruatwork@email.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:111827&height=100&section=footer" width="100%" />
-
 </div>
